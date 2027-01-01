@@ -60,6 +60,7 @@ mermaid:
   version: "latest"
 
 featured_posts:
+  - /engineering/system-design/whatsapp
   #- /programming/dp
   # - /exploration/the-wall
   - /engineering/foundation/cpp-senior-perspective
